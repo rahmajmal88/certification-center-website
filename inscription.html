@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centre de Formation - Inscription</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Centre de Formation Certifié</h1>
+        <nav>
+            <a href="pageacc.html">Accueil</a>
+            <a href="inscription.html">Inscription</a>
+            <a href="#recapitulatif">Récapitulatif</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Formulaire d'inscription -->
+        <section id="formulaire">
+            <h2>Formulaire d'inscription</h2>
+            <form id="registrationForm">
+                <label for="nom">Nom:</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="prenom">Prénom:</label>
+                <input type="text" id="prenom" name="prenom" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="niveau">Niveau d'étude:</label>
+                <input type="text" id="niveau" name="niveau" required>
+
+                <h3>Choisissez vos formations (2 à 3 choix ):</h3>
+                <div class="formation-choice">
+                    <input type="checkbox" id="devops" value="DevOps-800-4">
+                    <label for="devops">DevOps - 800 DT - 4 semaines</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="web1" value="Web Niveau 1-1000-6">
+                    <label for="web1">Développement Web Niveau 1 - 1000 DT - 6 semaines</label>
+                </div>
+                <div class="formation-choice">
+                    <input type="checkbox" id="web2" value="Web Niveau 2-1200-8">
+                    <label for="web2">Développement Web Niveau 2 - 1200 DT - 8 semaines</label>
+                </div>
+                <div class="formation-choice">
+                    <input type="checkbox" id="dl" value="Deep Learning-1500-10">
+                    <label for="dl">Deep Learning - 1500 DT - 10 semaines</label>
+                </div>
+                <div class="formation-choice">
+                    <input type="checkbox" id="python" value="Python-700-5">
+                    <label for="python">Python - 700 DT - 5 semaines</label>
+                </div>
+
+                <h3>Choisisser La Date de La Première Formation: </h3>
+                <h4 style="color: brown;">Notez Bien: Si vous avez choisit plusieurs formations les dates seront ajustées selon nos termes.</h4>
+                <div>    
+                    <label for="date-debut">Date de début de la première formation :</label>
+                    <input type="date" id="startDate" name="startDate" required>
+                </div>
+
+                <button type="button" id="validateButton">Valider</button>
+            </form>
+        </section>
+
+        <!-- Récapitulatif -->
+        <section id="recapitulatif">
+            <h2>Récapitulatif</h2>
+            <table id="summaryTable">
+                <thead>
+                    <tr>
+                        <th>Formation</th>
+                        <th>Durée</th>
+                        <th>Prix</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+            <p id="totalPrice"></p>
+            <button id="downloadPDF" class="PDF">Télécharger le reçu en PDF</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Centre de Formation Certifié</p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
